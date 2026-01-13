@@ -10,3 +10,7 @@ if (num1 === num2 && num2 === num3) {
         
         let mayorAMenor = [...numeros].sort((a, b) => b - a);
         let menorAMayor = [...numeros].sort((a, b) => a - b);
+
+        console.log("Orden de mayor a menor:", mayorAMenor);
+        console.log("Orden de menor a mayor:", menorAMayor);
+    }
